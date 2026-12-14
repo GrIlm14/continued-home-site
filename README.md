@@ -95,7 +95,9 @@ pnpm lint && pnpm build
 
 ## Deployment (Railway)
 
-- Service builds from `main` on GitHub with **pre-deploy command** `pnpm drizzle-kit migrate`.
+- Service builds from `main` on GitHub with **pre-deploy command**
+  `pnpm drizzle-kit migrate && pnpm tsx scripts/seed.ts` (seed is idempotent and
+  structure-only — it never creates editorial content).
 - Migrations are additive and documented in `drizzle/`; never run destructive schema changes by hand.
 - Custom domain: `www.continuedhome.com` (canonical), redirect from apex.
 - One production environment; no staging (per gameplan).
