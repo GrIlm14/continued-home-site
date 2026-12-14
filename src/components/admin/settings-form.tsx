@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
-import { saveSettings, saveCategory } from "@/app/admin/settings/actions";
+import { saveSettings, saveCategory } from "@/app/admin/(protected)/settings/actions";
 import { MediaPicker } from "@/components/admin/media-picker";
 
 interface SettingsValues {

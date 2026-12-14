@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import type { Block, BlockType } from "@/lib/blocks";
 import { BLOCK_LABELS, newBlockId } from "@/lib/blocks";
-import { saveArticle } from "@/app/admin/articles/actions";
+import { saveArticle } from "@/app/admin/(protected)/articles/actions";
 import { suggestSlug } from "@/lib/slug";
 import { MediaPicker } from "@/components/admin/media-picker";
 import { ProductPicker } from "@/components/admin/product-picker";

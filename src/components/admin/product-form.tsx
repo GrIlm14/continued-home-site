@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
-import { saveProduct } from "@/app/admin/products/actions";
+import { saveProduct } from "@/app/admin/(protected)/products/actions";
 import { MediaPicker } from "@/components/admin/media-picker";
 
 interface ProductData {

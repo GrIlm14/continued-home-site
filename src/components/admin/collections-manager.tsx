@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowDown, ArrowUp, Pencil, Plus, X } from "lucide-react";
-import { saveCollection } from "@/app/admin/collections/actions";
+import { saveCollection } from "@/app/admin/(protected)/collections/actions";
 import { MediaPicker } from "@/components/admin/media-picker";
 import { ProductPicker } from "@/components/admin/product-picker";
 import { StatusBadge } from "@/components/status-badge";

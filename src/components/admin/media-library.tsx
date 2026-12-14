@@ -3,7 +3,7 @@
 import { useCallback, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Upload, X } from "lucide-react";
-import { updateMediaMeta } from "@/app/admin/media/actions";
+import { updateMediaMeta } from "@/app/admin/(protected)/media/actions";
 
 interface MediaItem {
   id: number;
