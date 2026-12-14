@@ -43,7 +43,16 @@ export async function GET(
         Vary: "Accept",
       },
     });
-  } catch {
+  } catch (err) {
+    // Log the S3 error class so credential/endpoint problems are visible
+    // in deploy logs, distinct from plain missing objects.
+    console.error(
+      "media fetch failed",
+      key,
+      (err as { name?: string; $metadata?: { httpStatusCode?: number } })?.name,
+      (err as { $metadata?: { httpStatusCode?: number } })?.$metadata
+        ?.httpStatusCode,
+    );
     return new Response("Not found", { status: 404 });
   }
 }
