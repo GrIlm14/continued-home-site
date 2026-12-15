@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 
 import { getFeaturedCollections, getLatestArticles, getNavCategories, getSiteSettings } from "@/lib/queries";
@@ -9,6 +10,10 @@ import {NewsletterSignup} from "@/components/newsletter-signup";
 import {SITE_TAGLINE} from "@/lib/site";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 /**
  * Homepage — the front page of a digital magazine.
